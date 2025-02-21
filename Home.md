@@ -24,4 +24,4 @@ If you encounter any issues while using CARL2, check out the troubleshooting pag
 
 ---
 
-If you need further assistance, feel free to check the [GitHub Issues](https://github.com/LNDRLNDR/CARL2_App/issues) or reach out in the discussions! 🚀  
+If you need further assistance, contact support in the [Discord](https://discord.gg/y4xwPpCyWn). 
