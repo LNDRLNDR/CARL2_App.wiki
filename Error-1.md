@@ -2,8 +2,7 @@
 
 If you encounter this error, follow these steps to resolve it:
 
-1. **Install BakkesMod**  
-   Download and install BakkesMod from [bakkesmod.com](https://www.bakkesmod.com/).
+1. **(Re)install BakkesMod**: Download and install BakkesMod from [bakkesmod.com](https://www.bakkesmod.com/).
 
 2. Open both BakkesMod and Rocket League.  
 
