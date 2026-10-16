@@ -22,6 +22,9 @@ If you encounter any issues while using CARL2, check out the troubleshooting pag
 - **Error 21/22: Communication Blocked**  
   🔗 [Fix Error 21/22](https://github.com/LNDRLNDR/CARL2_App/wiki/Error-21-22)  
 
+- **Plugin Not Installed Automatically (CARL.dll)**  
+  🔗 [Manual plugin install](https://github.com/LNDRLNDR/CARL2_App/wiki/Manual-Plugin-Install)  
+
 ---
 
 If you need further assistance, contact support in the [Discord](https://discord.gg/y4xwPpCyWn). 
