@@ -4,7 +4,7 @@ CARL2 normally updates itself. If it could not, install the new version yourself
 
 ## [⬇ Download the latest CARL2](https://github.com/LNDRLNDR/CARL2_App/releases/latest)
 
-1. On that page, under **Assets**, click **CARL2-Vx.x.x-Installer.exe** (x.x.x is the version number). You do not need the other files.
+1. Click the link above. **CARL2-Vx.x.x-Installer.exe** downloads (x.x.x is the version number).
 2. Close CARL2.
 3. Open the downloaded file. If your browser warns about it, choose **Keep**.
 4. If Windows shows **Windows protected your PC**, click **More info**, then **Run anyway**.
