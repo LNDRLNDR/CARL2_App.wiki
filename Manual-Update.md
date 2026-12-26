@@ -2,7 +2,7 @@
 
 CARL2 normally updates itself. If it could not, install the new version yourself.
 
-## [⬇ Download the latest CARL2](https://github.com/LNDRLNDR/CARL2_App/releases/download/v3.0.1/CARL2-V3.0.1-Installer.exe)
+## [⬇ Download the latest CARL2](https://github.com/LNDRLNDR/CARL2_App/releases/download/v4.1.0/CARL2-V4.1.0-Installer.exe)
 
 1. Click the link above. **CARL2-Vx.x.x-Installer.exe** downloads (x.x.x is the version number).
 2. Close CARL2.
